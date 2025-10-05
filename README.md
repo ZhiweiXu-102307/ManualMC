@@ -1,2 +1,42 @@
-# ManualMC
-The tool can calculate stress values based on strain gauge data and plot Mohr's Circle, making it suitable for material mechanics analysis and particularly ideal for engineering stress calculation scenarios.可根据应变花采集数据计算应力值并绘制莫尔应力圆(Mohr Circle)。该工具适用于材料力学分析，特别适合工程应力计算场景。
+# ManualMC - 莫尔应力圆计算与可视化工具
+
+ManualMC是一个基于Python的工具，用于根据应变花采集数据计算应力值并绘制莫尔应力圆(Mohr Circle)。该工具适用于材料力学分析，特别适合工程应力计算场景。
+
+## 功能特性
+1. **应变转应力计算**：将应变花采集的应变值转换为应力值
+2. **莫尔圆绘制**：可视化展示应力状态
+3. **关键点标注**：自动标注莫尔圆上的关键应力点
+4. **角度计算**：自动计算并显示关键点连线角度
+
+![项目截图](./output/mohr_circle.png)
+
+## 系统要求
+- Python 3.6+
+- 依赖库：`numpy`, `matplotlib`
+
+## 安装依赖
+```bash
+pip install numpy matplotlib
+```
+
+## 使用说明
+
+1. 运行程序：
+```
+bash
+python main.py
+```
+或双击`run.bat`
+
+2. 按提示输入参数：
+
+- 0°方向的应变值(με)
+- 90°方向的应变值(με)
+- 45°方向的应变值(με)
+- 材料弹性模量(MPa)
+- 材料剪切模量(MPa)
+
+3. 程序将输出：
+
+- 转换后的应力值
+- 自动绘制的莫尔圆图像，保存在`./output/`目录下
